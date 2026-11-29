@@ -54,9 +54,9 @@
 54. Create a Java program to find the grade of a student based on percentage.
 55. Create a Java program to check whether a triangle is valid based on its three sides.
 56. Create a Java program to identify whether a triangle is equilateral, isosceles or scalene.
-57. Create a Java program to calculate an electricity bill based on units consumed.
+57. Create a Java program to calculate an electricity bill based on units consumed per month.
 58. Create a Java program to check whether a number is a two-digit, three-digit or four-digit number.
-59. Create a Java program to check whether three numbers are equal.
+59. Create a Java program to check whether three numbers are equal or not.
 60. Create a Java program to create a simple calculator using switch statements.
 
 
