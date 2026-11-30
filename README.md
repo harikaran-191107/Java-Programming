@@ -58,5 +58,14 @@
 58. Create a Java program to check whether a number is a two-digit, three-digit or four-digit number.
 59. Create a Java program to check whether three numbers are equal or not.
 60. Create a Java program to create a simple calculator using switch statements.
-
+61. Create a Java program to print numbers from 1 to N.
+62. Create a Java program to print numbers from N to 1.
+63. Create a Java program to print all even numbers from 1 to N.
+64. Create a Java program to print all odd numbers from 1 to N.
+65. Create a Java program to print the multiplication table of a given number.
+66. Create a Java program to find the sum of numbers from 1 to N.
+67. Create a Java program to find the sum of all even numbers from 1 to N.
+68. Create a Java program to find the sum of all odd numbers from 1 to N.
+69. Create a Java program to find the factorial of a given number.
+70. Create a Java program to count the number of digits in a given number.
 
