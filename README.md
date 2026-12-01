@@ -68,4 +68,8 @@
 68. Create a Java program to find the sum of all odd numbers from 1 to N.
 69. Create a Java program to find the factorial of a given number.
 70. Create a Java program to count the number of digits in a given number.
+71. Create a Java program to find the sum of digits of a given number.
+72. Create a Java program to find the product of digits of a given number.
+73. Create a Java program to reverse a given number.
+74. Create a Java program to check whether a number is a palindrome.
 
