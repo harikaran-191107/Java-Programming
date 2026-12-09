@@ -13,6 +13,6 @@ class Difference{
         else{
             diff=b-a;
         }
-        System.out.print("the diffference is:"+diff);
+        System.out.print("the diffference of the two digits is:"+diff);
     }
 }
