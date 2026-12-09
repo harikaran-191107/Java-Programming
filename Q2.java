@@ -7,7 +7,7 @@
         System.out.print("Enter the second digit:");
         int b=sc.nextInt();
         int sub=a-b;
-        System.out.print("the subtracted value is:"+sub);
+        System.out.print("the subtracted value of the two digits is:"+sub);
     }
     
 }
